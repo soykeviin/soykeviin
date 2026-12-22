@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" alt="Kevin Caballero, desarrollador full stack: sistemas a medida, apps iOS, automatización e IA" width="100%">
+<img src="assets/portada.jpg" alt="Kevin Caballero, desarrollador full stack. Capturas de sus proyectos: SUMA Wallet, DentoGest, Mbatowild, Vitral y Heterei" width="100%">
 
 <p align="center">
   <a href="https://sumawallet.com"><img src="https://img.shields.io/badge/SUMA_Wallet-sumawallet.com-0b0c12?style=for-the-badge&labelColor=7C3AED" alt="SUMA Wallet: sumawallet.com"></a>
