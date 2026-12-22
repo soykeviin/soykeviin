@@ -58,8 +58,8 @@ Pedidos, cocina, caja y comunicación con el cliente sincronizados en tiempo rea
 <code>React 19</code> <code>TypeScript</code> <code>Firebase</code> <code>Tiempo real</code> <code>PHP</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://vitral.sistemaspy.site"><img src="assets/vitral.jpg" alt="Página de Vitral con una fachada iluminada por video mapping"></a>
-<h4><a href="https://vitral.sistemaspy.site">Vitral</a> · video mapping en el navegador</h4>
+<img src="assets/vitral.jpg" alt="Página de Vitral con una fachada iluminada por video mapping">
+<h4>Vitral · video mapping en el navegador</h4>
 Composición por GPU en tiempo real, warp proyectivo y mesh warp, edge blending multiproyector, 120+ generadores GLSL, audio-reactividad, control remoto por QR y modo sin conexión.<br><br>
 <code>React</code> <code>TypeScript</code> <code>WebGL2</code> <code>Three.js</code> <code>Node.js</code> <code>WebSockets</code>
 </td>
@@ -102,7 +102,6 @@ E-commerce de marroquinería: catálogo por categorías, carrito, cuentas de cli
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soykeviin&show_icons=true&count_private=true&hide_border=true&bg_color=0b0c12&title_color=34e0c0&icon_color=9d7dff&text_color=c9ccd6" height="165" alt="Estadísticas de GitHub">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soykeviin&layout=compact&hide_border=true&bg_color=0b0c12&title_color=34e0c0&text_color=c9ccd6&langs_count=8" height="165" alt="Lenguajes más usados">
 </p>
 
