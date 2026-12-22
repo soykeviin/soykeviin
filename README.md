@@ -4,7 +4,7 @@
   <a href="https://sumawallet.com"><img src="https://img.shields.io/badge/SUMA_Wallet-sumawallet.com-0b0c12?style=for-the-badge&labelColor=7C3AED" alt="SUMA Wallet: sumawallet.com"></a>
   <a href="https://www.dentogest.com"><img src="https://img.shields.io/badge/DentoGest-dentogest.com-0b0c12?style=for-the-badge&labelColor=34e0c0" alt="DentoGest: dentogest.com"></a>
   <a href="https://www.linkedin.com/in/kevin-caballero-3b853a365"><img src="https://img.shields.io/badge/LinkedIn-Kevin_Caballero-0b0c12?style=for-the-badge&labelColor=0A66C2&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:sogueflix@gmail.com"><img src="https://img.shields.io/badge/Email-sogueflix@gmail.com-0b0c12?style=for-the-badge&labelColor=9d7dff&logo=maildotru&logoColor=white" alt="Email: sogueflix@gmail.com"></a>
+  <a href="mailto:kevincc.py@gmail.com"><img src="https://img.shields.io/badge/Email-kevincc.py@gmail.com-0b0c12?style=for-the-badge&labelColor=9d7dff&logo=maildotru&logoColor=white" alt="Email: kevincc.py@gmail.com"></a>
 </p>
 
 ---
@@ -105,4 +105,4 @@ E-commerce de marroquinería: catálogo por categorías, carrito, cuentas de cli
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soykeviin&layout=compact&hide_border=true&bg_color=0b0c12&title_color=34e0c0&text_color=c9ccd6&langs_count=8" height="165" alt="Lenguajes más usados">
 </p>
 
-<p align="center"><sub>¿Tenés un proyecto en mente? Escribime a <a href="mailto:sogueflix@gmail.com">sogueflix@gmail.com</a>.</sub></p>
+<p align="center"><sub>¿Tenés un proyecto en mente? Escribime a <a href="mailto:kevincc.py@gmail.com">kevincc.py@gmail.com</a>.</sub></p>
